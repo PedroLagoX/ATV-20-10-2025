@@ -1,0 +1,6 @@
+br\com\api\produtos\modelo\ProdutoModelo.class
+br\com\api\produtos\modelo\RespostaModelo.class
+br\com\api\produtos\controle\ProdutoControle.class
+br\com\api\produtos\repositorio\ProdutoRepositorio.class
+br\com\api\produtos\ProdutosApplication.class
+br\com\api\produtos\servico\ProdutoServico.class
